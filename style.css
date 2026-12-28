@@ -421,4 +421,27 @@ footer {
     flex-direction: column;
     align-items: flex-start;
   }
+  #form-status {
+  display: none;
+  margin-top: 18px;
+  padding: 16px;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+#form-status.visible {
+  display: block;
+}
+
+#form-status.success {
+  background: rgba(21, 150, 110, 0.12);
+  border-left: 3px solid #15966e;
+  color: #38bd91;
+}
+
+#form-status.error {
+  background: rgba(200, 50, 50, 0.12);
+  border-left: 3px solid #c83232;
+  color: #c83232;
+}
 }
