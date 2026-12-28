@@ -542,42 +542,53 @@
           </div>
         </div>
       </section>
-      <section class="contact" id="contact">
-        <div class="section-inner contact-layout">
-          <div>
-            <div class="section-label">Let's talk</div>
-            <h2>Make your next move your best one.</h2>
-            <p>
-              Tell us what you're working toward. We'll start with a thoughtful
-              conversation about the challenge, the opportunity, and what comes
-              next.
-            </p>
-          </div>
-          <form id="contact-form"action="https://api.web3forms.com/submit" method="POST">
-             <input type="hidden" name="access_key" value="219f8b5f-f2d4-464d-ba25-2039471a8dc1">
-            <input
-              type="text"
-              name="name"
-              placeholder="Your name"
-              aria-label="Your name"
-              required
-            /><input
-              type="email"
-              name="email"
-              placeholder="Work email"
-              aria-label="Work email"
-              required
-            /><textarea
-              name="message"
-              placeholder="What would you like to achieve?"
-              aria-label="Your message"
-              required
-            ></textarea
-            ><button class="button" type="submit">Send an Inquiry</button>
-            <div id="form-status" role="status"></div>
-          </form>
-        </div>
-      </section>
+<section class="contact" id="contact">
+  <div class="section-inner contact-layout">
+    <div>
+      <div class="section-label">Let's talk</div>
+      <h2>Make your next move your best one.</h2>
+      <p>
+        Tell us what you're working toward. We'll start with a thoughtful
+        conversation about the challenge, the opportunity, and what comes
+        next.
+      </p>
+    </div>
+
+    <form
+      id="contact-form"
+      action="https://api.web3forms.com/submit"
+      method="POST"
+    >
+      <input type="hidden" name="access_key" value="219f8b5f-f2d4-464d-ba25-2039471a8dc1">
+
+      <input type="hidden" name="subject" value="New StrategicEdge Website Inquiry">
+
+      <input
+        type="text"
+        name="name"
+        placeholder="Your name"
+        required
+      >
+
+      <input
+        type="email"
+        name="email"
+        placeholder="Work email"
+        required
+      >
+
+      <textarea
+        name="message"
+        placeholder="What would you like to achieve?"
+        required
+      ></textarea>
+
+      <button class="button" type="submit">
+        Send an Inquiry
+      </button>
+    </form>
+  </div>
+</section>
     </main>
     <footer>
       <div class="footer-inner">
